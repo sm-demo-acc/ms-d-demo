@@ -1,0 +1,562 @@
+{
+  "em-001": {
+    "category": "Lieferstatus",
+    "confidence": 0.96,
+    "reasoning": "Die Kundin fragt explizit nach dem Verbleib ihrer Bestellung und verweist auf die fehlende Aktualisierung der Sendungsverfolgung.",
+    "language": "de",
+    "draft_response": "Grüezi Frau Brunner\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir haben Ihre Anfrage erhalten und klären umgehend beim Transportpartner ab, wo sich Ihr Paket aktuell befindet. Sie erhalten von uns innerhalb eines Arbeitstages eine Rückmeldung mit dem aktuellen Lieferstatus. Wir bitten Sie um etwas Geduld und danken Ihnen für Ihr Verständnis.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-002": {
+    "category": "Retoure",
+    "confidence": 0.97,
+    "reasoning": "Der Kunde möchte einen Artikel wegen falscher Grösse zurücksenden und bittet um ein Retourenetikett.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Keller\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Gerne senden wir Ihnen ein Retourenetikett per E-Mail zu, damit Sie den Schlafsack kostenlos zurücksenden können. Sobald die Ware bei uns eingetroffen ist, erstatten wir Ihnen den Betrag oder lösen auf Wunsch die Bestellung in Grösse L aus. Bitte legen Sie den Lieferschein der Rücksendung bei.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-003": {
+    "category": "Reklamation",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin meldet eine beschädigte Zeltstange und verlangt Ersatz, was eine klassische Reklamation ist.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-004": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.94,
+    "reasoning": "Der Kunde meldet eine doppelte Belastung seiner Kreditkarte und verlangt eine Rückerstattung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-005": {
+    "category": "Lieferstatus",
+    "confidence": 0.88,
+    "reasoning": "Der Kunde fragt nach dem Verbleib seiner Lieferung, auch wenn die Bestellnummer fehlt.",
+    "language": "en",
+    "draft_response": "Hello Mr O'Connor\n\nThank you for reaching out about your delivery. So that we can locate your parcel quickly, could you please send us your [order number] or the email address used for the purchase? As soon as we have this information, we will check the shipment status with our carrier and get back to you within one working day. We apologise for the wait and appreciate your patience.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-006": {
+    "category": "Produktanfrage",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin stellt vor dem Kauf konkrete Fragen zur Belastbarkeit und zum Lieferumfang eines Produkts.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-007": {
+    "category": "Reklamation",
+    "confidence": 0.76,
+    "reasoning": "Der Kunde beschwert sich wiederholt und deutlich über mangelhafte Qualität, weshalb die Beschwerde als Hauptanliegen gewertet wird.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-008": {
+    "category": "Sonstiges",
+    "confidence": 0.97,
+    "reasoning": "Es handelt sich um unaufgeforderte Werbung ohne Bezug zu einer Kundenbestellung.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-009": {
+    "category": "Lieferstatus",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin erkundigt sich nach dem voraussichtlichen Liefertermin ihrer Bestellung.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Anliker\n\nVielen Dank für Ihre Anfrage zur Bestellung [Bestellnummer]. Wir prüfen den aktuellen Stand Ihrer Sendung und melden uns so rasch wie möglich mit einem konkreten Liefertermin bei Ihnen. In der Regel erhalten Sie zudem eine separate Versandbestätigung mit Trackinglink, sobald das Paket unser Lager verlässt. Besten Dank für Ihre Geduld.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-010": {
+    "category": "Retoure",
+    "confidence": 0.96,
+    "reasoning": "Der Kunde möchte die Gartenstühle wegen abweichender Farbe zurückgeben und fragt nach dem Vorgehen.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Roth\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Es tut uns leid, dass die Farbe nicht Ihren Erwartungen entspricht. Gerne stellen wir Ihnen ein kostenloses Retourenetikett aus, die Rücksendekosten übernehmen selbstverständlich wir. Nach Eingang der Ware erstatten wir Ihnen den vollen Kaufbetrag innert 5 bis 10 Arbeitstagen.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-011": {
+    "category": "Sonstiges",
+    "confidence": 0.6,
+    "reasoning": "Die Nachricht wirkt auf den ersten Blick wie ein Lob ohne konkretes Anliegen und wird deshalb als allgemeine Rückmeldung eingestuft.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-012": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin stellt eine Frage zur Mehrwertsteuer auf ihrer Rechnung und bittet um Korrektur.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-013": {
+    "category": "Lieferstatus",
+    "confidence": 0.92,
+    "reasoning": "Der Kunde möchte wissen, ob seine Bestellung noch vor dem Umzug an die aktuelle Adresse geliefert wird.",
+    "language": "de",
+    "draft_response": "Grüezi Herr Schmid\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir prüfen umgehend, wann Ihre Lieferung voraussichtlich eintrifft, und melden uns mit einem konkreten Termin bei Ihnen. Sollte sich die Zustellung mit Ihrem Umzug überschneiden, können wir die Lieferadresse in Absprache mit Ihnen anpassen. Sie hören spätestens morgen von uns.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-014": {
+    "category": "Produktanfrage",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin stellt vor dem Kauf Fragen zu Eignung, Abmessungen und Varianten eines Produkts.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-015": {
+    "category": "Retoure",
+    "confidence": 0.9,
+    "reasoning": "Die Kundin möchte das Duvet wegen einer Allergie zurückgeben und fragt nach dem Ablauf.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Meier\n\nVielen Dank für Ihre Nachricht, und es tut uns leid zu hören, dass Sie auf das Füllmaterial reagieren. Damit wir die Rücksendung erfassen können, benötigen wir noch Ihre [Bestellnummer] – Sie finden sie in der Bestellbestätigung. Alternativ suchen wir die Bestellung gerne über Ihre E-Mail-Adresse heraus. Anschliessend erhalten Sie von uns ein kostenloses Retourenetikett und wir erstatten den Betrag nach Wareneingang.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-016": {
+    "category": "Lieferstatus",
+    "confidence": 0.68,
+    "reasoning": "Die sehr knappe Nachricht fragt nach dem Verbleib eines Pakets, enthält aber keinerlei Angaben zur Bestellung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-017": {
+    "category": "Sonstiges",
+    "confidence": 0.96,
+    "reasoning": "Es handelt sich um eine Stellenbewerbung und nicht um ein Kundenanliegen.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-018": {
+    "category": "Reklamation",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin meldet eine beschädigte Lieferung mit defekten Artikeln und erwartet Ersatz oder eine Preisreduktion.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-019": {
+    "category": "Retoure",
+    "confidence": 0.93,
+    "reasoning": "Der Kunde möchte den nicht passenden Veloträger retournieren und bittet um die Unterlagen.",
+    "language": "de",
+    "draft_response": "Grüezi Herr Gerber\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Es tut uns leid, dass der Veloträger trotz Kompatibilitätsangabe nicht auf Ihr Fahrzeug passt. Wir senden Ihnen gerne ein kostenloses Retourenetikett sowie die Rücksendeanleitung per E-Mail zu. Nach Eingang und Prüfung der Ware erstatten wir Ihnen den vollen Betrag auf das ursprüngliche Zahlungsmittel.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-020": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.95,
+    "reasoning": "Der Kunde bittet um eine Rechnungskopie für seine Spesenabrechnung.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-021": {
+    "category": "Lieferstatus",
+    "confidence": 0.72,
+    "reasoning": "Die Kundin fragt auf Französisch nach dem Verbleib ihrer überfälligen Bestellung, die Sprache erhöht jedoch die Unsicherheit der Einordnung.",
+    "language": "fr",
+    "draft_response": null
+  },
+  "em-022": {
+    "category": "Produktanfrage",
+    "confidence": 0.89,
+    "reasoning": "Der Kunde erkundigt sich nach der Verfügbarkeit und dem Preis von Ersatzteilen für ein gekauftes Produkt.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-023": {
+    "category": "Retoure",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin möchte einen ungeöffneten Artikel zurückgeben und fragt nach dem Rückgabeprozess.",
+    "language": "en",
+    "draft_response": "Hello Ms Fletcher\n\nThank you for your message regarding order [order number]. Returning the unopened kettle is no problem at all. We will email you a prepaid return label for UK customers together with simple step-by-step instructions. Once the item arrives back at our warehouse, we will issue a full refund to the original payment method within 5 to 10 working days.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-024": {
+    "category": "Lieferstatus",
+    "confidence": 0.92,
+    "reasoning": "Der Kunde meldet, dass seine Sendung laut Tracking seit Tagen im Verteilzentrum feststeckt, und bittet um Abklärung.",
+    "language": "de",
+    "draft_response": "Grüezi Herr Baumgartner\n\nVielen Dank für Ihre Nachricht. Damit wir Ihre Sendung beim Transportpartner nachverfolgen können, senden Sie uns bitte kurz Ihre [Bestellnummer] aus der Bestellbestätigung. Wir eröffnen dann umgehend eine Nachforschung und geben Ihnen innerhalb von ein bis zwei Arbeitstagen Bescheid. Sollte das Paket tatsächlich verloren gegangen sein, senden wir Ihnen selbstverständlich kostenlos Ersatz.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-025": {
+    "category": "Sonstiges",
+    "confidence": 0.93,
+    "reasoning": "Es handelt sich um eine B2B-Anfrage zu einer möglichen Geschäftspartnerschaft und nicht um ein Endkundenanliegen.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-026": {
+    "category": "Reklamation",
+    "confidence": 0.91,
+    "reasoning": "Der Kunde beschwert sich über eine wiederholt falsche Lieferung trotz vorheriger Zusicherung.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-027": {
+    "category": "Retoure",
+    "confidence": 0.96,
+    "reasoning": "Die Kundin möchte das Kissenset zurückgeben, weil es farblich nicht passt, und fragt nach dem Vorgehen.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Odermatt\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Für die Rücksendung benötigen Sie eine Retourennummer, die wir Ihnen gerne zusammen mit einem vorfrankierten Etikett per E-Mail zustellen. Bitte kleben Sie das Etikett gut sichtbar auf das Paket und geben Sie es bei einer Poststelle ab. Die Rückerstattung erfolgt nach Wareneingang auf Ihr ursprüngliches Zahlungsmittel.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-028": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.9,
+    "reasoning": "Der Kunde reklamiert eine ausstehende Rückerstattung auf sein Bankkonto, was ein Zahlungs- und Abrechnungsthema ist.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-029": {
+    "category": "Lieferstatus",
+    "confidence": 0.94,
+    "reasoning": "Der Kunde bittet um ein Update zu seiner Sendung, die seit Tagen keine Trackingbewegung zeigt.",
+    "language": "en",
+    "draft_response": "Hello Mr Bennett\n\nThank you for your message about order [order number]. We will contact our carrier right away to find out where your shipment currently is and whether it is being held at UK customs. You will hear back from us within one working day with a concrete update. Thank you for your patience in the meantime.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-030": {
+    "category": "Produktanfrage",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin stellt vor dem Kauf Fragen zur Waschbarkeit und Nachbestellbarkeit der Kissen.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-031": {
+    "category": "Retoure",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin möchte die Wanderschuhe wegen falscher Grösse umtauschen oder zurückgeben.",
+    "language": "en",
+    "draft_response": "Hello Megan\n\nThank you for your message about order [order number]. We are happy to exchange the boots for size 40.5, provided it is in stock – otherwise we will issue a full refund. We will send you a prepaid return label by email so you can send the boots back free of charge. As soon as the return arrives, we will ship the new size or process the refund.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-032": {
+    "category": "Lieferstatus",
+    "confidence": 0.93,
+    "reasoning": "Der Kunde möchte wissen, ob seine Bestellung rechtzeitig zum Geburtstag eintrifft.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Marti\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir prüfen sofort den aktuellen Versandstatus und geben Ihnen noch heute eine ehrliche Einschätzung, ob die Lieferung bis Samstag eintrifft. Falls es knapp werden sollte, melden wir uns proaktiv bei Ihnen, damit Sie rechtzeitig eine Alternative organisieren können. Besten Dank für Ihr Verständnis.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-033": {
+    "category": "Reklamation",
+    "confidence": 0.92,
+    "reasoning": "Der Kunde meldet einen Defekt kurz nach dem Kauf und erwartet Ersatz oder Reparatur.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-034": {
+    "category": "Sonstiges",
+    "confidence": 0.85,
+    "reasoning": "Die Nachricht betrifft eine Hotelbuchung eines anderen Unternehmens und wurde offensichtlich an die falsche Adresse gesendet.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-035": {
+    "category": "Reklamation",
+    "confidence": 0.79,
+    "reasoning": "Die Kundin kritisiert die Produktqualität in scharfem Ton, weshalb die Nachricht primär als Beschwerde eingestuft wird, obwohl auch eine Rückgabe verlangt wird.",
+    "language": "it",
+    "draft_response": null
+  },
+  "em-036": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.92,
+    "reasoning": "Der Kunde bittet um eine korrigierte Rechnung mit der richtigen Rechnungsadresse.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-037": {
+    "category": "Lieferstatus",
+    "confidence": 0.95,
+    "reasoning": "Die Kundin fragt nach dem Stand ihrer Bestellung, deren Lieferfrist überschritten ist.",
+    "language": "de",
+    "draft_response": "Grüezi Frau Wyss\n\nVielen Dank für Ihre geduldige Nachfrage zur Bestellung [Bestellnummer]. Wir entschuldigen uns für die Verzögerung und klären umgehend ab, ob es beim Lieferanten zu einem Engpass gekommen ist. Sie erhalten von uns innerhalb eines Arbeitstages einen verbindlichen neuen Liefertermin. Besten Dank für Ihr Verständnis.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-038": {
+    "category": "Produktanfrage",
+    "confidence": 0.93,
+    "reasoning": "Der Kunde stellt Kompatibilitäts- und Versandfragen zu Grillzubehör vor dem Kauf.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-039": {
+    "category": "Retoure",
+    "confidence": 0.94,
+    "reasoning": "Der Kunde möchte eine versehentliche Doppelbestellung ungeöffnet zurücksenden.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Brunner\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Das kann passieren – die ungeöffnete Zweitlieferung können Sie problemlos an uns zurücksenden. Wir stellen Ihnen ein kostenloses Retourenetikett aus und erstatten den vollen Betrag innert 5 bis 10 Arbeitstagen nach Wareneingang auf Ihr ursprüngliches Zahlungsmittel. Sie müssen nichts weiter unternehmen, als das Paket bei der Post abzugeben.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-040": {
+    "category": "Reklamation",
+    "confidence": 0.78,
+    "reasoning": "Die Kundin meldet sehr emotional einen gefährlichen Produktdefekt, allerdings ohne Bestellnummer, was die Zuordnung erschwert.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-041": {
+    "category": "Lieferstatus",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin fragt nach dem Verbleib ihrer Sendung und möglichen Zollformalitäten.",
+    "language": "en",
+    "draft_response": "Hello Ms Osei\n\nThank you for your message about order [order number]. We will check with our shipping partner whether your parcel is currently being processed by customs and whether any import duties apply. You will receive an update from us within one working day, including the expected delivery date. Thank you for your patience.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-042": {
+    "category": "Sonstiges",
+    "confidence": 0.98,
+    "reasoning": "Die Nachricht ist offensichtlicher Spam ohne jeden Bezug zu einer Bestellung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-043": {
+    "category": "Retoure",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin kündigt die Rücksendung eines Artikels an und bittet um Rückerstattung auf ihr Bankkonto.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Lang\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir haben Ihre Rücksendung vorgemerkt und erstatten den Betrag nach Wareneingang gerne auf das von Ihnen angegebene Bankkonto. Bitte beachten Sie, dass die Verarbeitung nach Eintreffen der Ware 5 bis 10 Arbeitstage dauern kann. Sie erhalten eine Bestätigung, sobald die Rückerstattung ausgelöst wurde.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-044": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin meldet eine Mahnung trotz bereits bezahlter Rechnung und bittet um Prüfung.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-045": {
+    "category": "Lieferstatus",
+    "confidence": 0.86,
+    "reasoning": "Der Kunde meldet, dass sein Paket als zugestellt gilt, aber nicht angekommen ist, und bittet um Nachforschung beim Transporteur.",
+    "language": "de",
+    "draft_response": "Grüezi Herr Kessler\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir eröffnen umgehend eine Nachforschung beim Transportpartner, um zu klären, wo das Paket abgegeben wurde. Diese Abklärung dauert in der Regel zwei bis drei Arbeitstage, wir halten Sie auf dem Laufenden. Sollte das Paket nicht auffindbar sein, senden wir Ihnen kostenlos Ersatz oder erstatten den Betrag.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-046": {
+    "category": "Produktanfrage",
+    "confidence": 0.91,
+    "reasoning": "Der Kunde fragt nach der Wiederverfügbarkeit eines Produkts und nach Vorbestellmöglichkeiten.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-047": {
+    "category": "Reklamation",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin beanstandet, dass sie ein offensichtlich gebrauchtes Produkt als Neuware erhalten hat.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-048": {
+    "category": "Retoure",
+    "confidence": 0.94,
+    "reasoning": "Der Kunde möchte das zu kleine Zelt zurückgeben und allenfalls ein grösseres Modell bestellen.",
+    "language": "de",
+    "draft_response": "Hallo Herr Aebi\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Da das Zelt nur testweise aufgebaut wurde, nehmen wir es selbstverständlich zurück. Wir senden Ihnen ein kostenloses Retourenetikett zu, und bei einer Neubestellung des grösseren Modells verrechnen wir den Betrag gerne direkt. Melden Sie sich einfach kurz, sobald Sie sich entschieden haben.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-049": {
+    "category": "Lieferstatus",
+    "confidence": 0.92,
+    "reasoning": "Die Kundin fragt nach ihrer seit neun Tagen unterwegs gemeldeten Sendung und den nächsten Schritten.",
+    "language": "en",
+    "draft_response": "Hello Ms Jenkins\n\nThank you for your message about order [order number]. Nine days in transit is indeed unusual, so we will start an investigation with our carrier immediately. If the parcel cannot be located within the next few days, we will offer you a free replacement or a full refund – whichever you prefer. We will keep you updated on the progress.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-050": {
+    "category": "Produktanfrage",
+    "confidence": 0.62,
+    "reasoning": "Der Kunde fragt nach Informationen zum Sortiment, was als allgemeine Produktanfrage interpretiert wird, obwohl kein konkretes Produkt genannt ist.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-051": {
+    "category": "Retoure",
+    "confidence": 0.91,
+    "reasoning": "Die Kundin möchte den unbenutzten Gartenschlauch zurückgeben und fragt nach dem Ablauf.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Frei\n\nVielen Dank für Ihre Nachricht. Die Rücksendung des unbenutzten Gartenschlauchs ist kein Problem – damit wir sie erfassen können, senden Sie uns bitte noch Ihre [Bestellnummer] aus der Bestellbestätigung. Anschliessend erhalten Sie von uns ein vorfrankiertes Retourenetikett per E-Mail. Nach Wareneingang erstatten wir Ihnen den vollen Betrag.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-052": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.93,
+    "reasoning": "Der Kunde bittet um eine neue Rechnung auf den Firmennamen mit Mehrwertsteuernummer.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-053": {
+    "category": "Lieferstatus",
+    "confidence": 0.89,
+    "reasoning": "Der Kunde fragt nach seiner verspäteten Expresslieferung und der Rückerstattung der Expressgebühr.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Näf\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer], und entschuldigen Sie die Verzögerung trotz Expressversand. Wir klären sofort ab, wo sich Ihr Paket befindet, und geben Ihnen noch heute Bescheid. Da die zugesicherte Lieferfrist nicht eingehalten wurde, erstatten wir Ihnen die Expressgebühr selbstverständlich zurück. Besten Dank für Ihre Geduld.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-054": {
+    "category": "Reklamation",
+    "confidence": 0.88,
+    "reasoning": "Die Kundin meldet einen fehlenden Artikel in der Lieferung und verlangt Nachlieferung oder Erstattung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-055": {
+    "category": "Sonstiges",
+    "confidence": 0.58,
+    "reasoning": "Die allgemeine Frage nach Geschenkservices bezieht sich nicht auf ein konkretes Produkt oder eine Bestellung und wird daher als sonstiges Anliegen eingestuft.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-056": {
+    "category": "Retoure",
+    "confidence": 0.92,
+    "reasoning": "Der Kunde möchte das zu spät gelieferte Set ungeöffnet retournieren und bittet um ein Etikett.",
+    "language": "de",
+    "draft_response": "Guten Tag Herr Bühler\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer], und entschuldigen Sie die verspätete Zustellung. Selbstverständlich können Sie das ungeöffnete Set zurücksenden – das Rücksendeetikett erhalten Sie in Kürze per E-Mail. Nach Eingang der Ware erstatten wir Ihnen den vollen Betrag inklusive der ursprünglichen Versandkosten. Wir bedauern die Umstände sehr.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-057": {
+    "category": "Lieferstatus",
+    "confidence": 0.87,
+    "reasoning": "Die Kundin stellt eine Frage zur Avisierung und zum Zeitfenster ihrer bevorstehenden Lieferung.",
+    "language": "de",
+    "draft_response": "Grüezi Frau Graf\n\nVielen Dank für Ihre Nachricht. Unsere Transportpartner avisieren die Zustellung in der Regel am Vorabend per E-Mail oder SMS, sofern Ihre Kontaktangaben hinterlegt sind. Über den Link in der Avisierung können Sie bei den meisten Partnern ein Wunschzeitfenster oder einen Ablageort wählen. Falls Sie uns Ihre [Bestellnummer] senden, prüfen wir gerne, welcher Partner Ihre Sendung ausliefert.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-058": {
+    "category": "Sonstiges",
+    "confidence": 0.84,
+    "reasoning": "Der Kunde meldet einen technischen Fehler im Onlineshop, was kein klassisches Bestellanliegen ist.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-059": {
+    "category": "Sonstiges",
+    "confidence": 0.66,
+    "reasoning": "Die sehr vage Nachricht ohne Rechnungs- oder Bestellnummer lässt das Anliegen nicht klar erkennen und wird daher als unklares Anliegen eingestuft.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-060": {
+    "category": "Reklamation",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin beschwert sich über die unsachgemässe Zustellung und den dadurch entstandenen Schaden am Produkt.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-061": {
+    "category": "Lieferstatus",
+    "confidence": 0.95,
+    "reasoning": "Der Kunde fragt nach einem neuen Liefertermin für seine überfällige Bestellung.",
+    "language": "de",
+    "draft_response": "Hallo Herr Widmer\n\nBesten Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir prüfen den aktuellen Versandstatus und teilen Ihnen so rasch wie möglich einen verbindlichen Liefertermin mit. Entschuldigen Sie bitte die Verzögerung gegenüber der angegebenen Lieferfrist. Sie hören spätestens morgen von uns.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-062": {
+    "category": "Produktanfrage",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin stellt detaillierte Fragen zu Material und Zertifizierungen eines Produkts vor dem Kauf.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-063": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.71,
+    "reasoning": "Die knappe Nachricht betont die Geldrückforderung, weshalb sie als Zahlungsanliegen interpretiert wird, obwohl auch eine Rücksendung gemeint sein könnte.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-064": {
+    "category": "Lieferstatus",
+    "confidence": 0.95,
+    "reasoning": "Der Kunde bittet um die Trackingnummer zu seiner versendeten Bestellung.",
+    "language": "en",
+    "draft_response": "Hello Mr Hamilton\n\nThank you for your message about order [order number]. We apologise that the tracking number was missing from your shipping confirmation. We will look up the tracking link right away and send it to you in a separate email today. If the parcel has not arrived within the expected timeframe, please let us know and we will investigate with the carrier.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-065": {
+    "category": "Reklamation",
+    "confidence": 0.92,
+    "reasoning": "Die Kundin meldet die Lieferung eines falschen Produkts und verlangt die Zustellung des richtigen Artikels.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-066": {
+    "category": "Sonstiges",
+    "confidence": 0.9,
+    "reasoning": "Der Kunde stellt ein Datenschutzanliegen zur Löschung seines Kontos, das keiner Bestellkategorie zugeordnet werden kann.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-067": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.91,
+    "reasoning": "Die Kundin hat eine Frage zur belasteten Währung und zu den Gebühren auf ihrer Abrechnung.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-068": {
+    "category": "Retoure",
+    "confidence": 0.93,
+    "reasoning": "Der Kunde möchte zwei von drei Artikeln seiner Bestellung zurückgeben und fragt nach der Teilrücksendung.",
+    "language": "de",
+    "draft_response": "Grüezi Herr Sutter\n\nVielen Dank für Ihre Nachricht. Eine Teilrücksendung ist selbstverständlich möglich – senden Sie uns dazu bitte kurz Ihre [Bestellnummer], damit wir die beiden Artikel korrekt erfassen können. Sie erhalten anschliessend ein Retourenetikett, und der Betrag für die zurückgesendeten Artikel wird nach Wareneingang automatisch erstattet. Den Klapptisch können Sie natürlich behalten.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-069": {
+    "category": "Lieferstatus",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin fragt dringend nach ihrer überfälligen Bestellung, die sie vor einer Reise benötigt.",
+    "language": "de",
+    "draft_response": "Hallo Frau Bosshard\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer]. Wir verstehen die Dringlichkeit und klären sofort ab, ob die Lieferung bis Donnerstag bei Ihnen eintrifft. Sie erhalten noch heute eine Rückmeldung von uns – falls es zeitlich nicht reicht, melden wir uns wie gewünscht telefonisch bei Ihnen. Besten Dank für Ihre Geduld.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-070": {
+    "category": "Produktanfrage",
+    "confidence": 0.95,
+    "reasoning": "Der Kunde bittet vor dem Kauf um einen Vergleich zweier Zeltmodelle.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-071": {
+    "category": "Reklamation",
+    "confidence": 0.83,
+    "reasoning": "Der Kunde beanstandet einen starken Chemiegeruch und vermutet einen Materialfehler, was primär eine Beschwerde darstellt.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-072": {
+    "category": "Lieferstatus",
+    "confidence": 0.74,
+    "reasoning": "Der Kunde fragt sehr aufgebracht nach dem Verbleib seiner Bestellung, der drohende Ton und die Rückforderung erschweren jedoch die eindeutige Einordnung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-073": {
+    "category": "Sonstiges",
+    "confidence": 0.92,
+    "reasoning": "Es handelt sich um eine Interviewanfrage einer Studentin und nicht um ein Kundenanliegen.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-074": {
+    "category": "Rechnungsfrage",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin bittet um eine Ratenzahlung für ihre offene Rechnung.",
+    "language": "de",
+    "draft_response": null
+  },
+  "em-075": {
+    "category": "Produktanfrage",
+    "confidence": 0.93,
+    "reasoning": "Die Kundin stellt eine Kompatibilitätsfrage zu einem Produkt aus dem Sortiment.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-076": {
+    "category": "Lieferstatus",
+    "confidence": 0.91,
+    "reasoning": "Der Kunde meldet einen defekten Trackinglink und möchte wissen, ob seine Bestellung tatsächlich versendet wurde.",
+    "language": "en",
+    "draft_response": "Hello Mr Cooper\n\nThank you for your message about order [order number]. We are sorry the tracking link is not working – we will verify with our warehouse that the parcel was handed over to the carrier and send you a working tracking link today. If there was an issue with the dispatch, we will let you know immediately and arrange a solution. Thank you for flagging this.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-077": {
+    "category": "Retoure",
+    "confidence": 0.8,
+    "reasoning": "Die Kundin verlangt ausdrücklich ein Retourenetikett und die Rückerstattung, weshalb die Nachricht als Rücksendewunsch eingestuft wird.",
+    "language": "de",
+    "draft_response": "Guten Tag Frau Schuler\n\nVielen Dank für Ihre Nachricht zur Bestellung [Bestellnummer], und es tut uns sehr leid, dass die Gartenbank gebrochen ist. Selbstverständlich erhalten Sie ein kostenloses Retourenetikett und nach Wareneingang die volle Rückerstattung auf Ihr ursprüngliches Zahlungsmittel. Wir leiten den Fall zudem an unsere Qualitätssicherung weiter, damit der Materialfehler geprüft wird. Wir entschuldigen uns für die Unannehmlichkeiten.\n\nFreundliche Grüsse\nIhr Nordwind Commerce Kundenservice\n\n(Hinweis: Diese Antwort wird vor dem Versand von einem Mitarbeitenden geprüft.)"
+  },
+  "em-078": {
+    "category": "Retoure",
+    "confidence": 0.94,
+    "reasoning": "Die Kundin möchte die Lichterkette wegen abweichender Lichtfarbe zurückgeben und fragt nach dem Ablauf.",
+    "language": "en",
+    "draft_response": "Hello Ms Moretti\n\nThank you for your message about order [order number]. We are sorry the light colour does not match the product photos. We will send you a prepaid return label by email so you can return the garden lights free of charge. Once the return reaches our warehouse, we will refund the full amount to your original payment method within 5 to 10 working days.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  },
+  "em-079": {
+    "category": "Reklamation",
+    "confidence": 0.9,
+    "reasoning": "Die Kundin beschwert sich nachdrücklich über einen beschädigten Artikel und die ausbleibende Antwort des Kundendiensts.",
+    "language": "en",
+    "draft_response": null
+  },
+  "em-080": {
+    "category": "Retoure",
+    "confidence": 0.95,
+    "reasoning": "Der Kunde möchte die nicht passende Grillabdeckung zurücksenden und stattdessen die grössere Version bestellen.",
+    "language": "en",
+    "draft_response": "Hello Mr Wells\n\nThank you for your message about order [order number]. No problem at all – we will email you a prepaid return label for the unused BBQ cover. As soon as the return arrives, we will refund the amount, and you are welcome to order the XL version at any time. If you like, we can also reserve the XL cover for you now so it does not sell out.\n\nYour Nordwind Commerce Customer Service\n\n(Note: This reply is reviewed by a human agent before sending.)"
+  }
+}

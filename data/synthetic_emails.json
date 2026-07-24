@@ -1,0 +1,802 @@
+[
+  {
+    "id": "em-001",
+    "sender_name": "Lea Brunner",
+    "sender_email": "l.brunner@example-mail.ch",
+    "subject": "Wo ist meine Bestellung ORD-45821?",
+    "body": "Grüezi\n\nIch habe vor zehn Tagen Gartenmöbel bei Ihnen bestellt (Bestellnummer ORD-45821), aber die Sendungsverfolgung zeigt seit Tagen keinen neuen Status an. Können Sie mir sagen, wo das Paket steckt? Wir hätten die Möbel gerne bis am Samstag, da wir Besuch bekommen.\n\nBesten Dank und freundliche Grüsse\nLea Brunner",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-002",
+    "sender_name": "Marco Keller",
+    "sender_email": "marco.keller@webmail-beispiel.ch",
+    "subject": "Rücksendung Schlafsack – falsche Grösse",
+    "body": "Guten Tag\n\nIch habe den Schlafsack aus der Bestellung #482913 erhalten, leider ist er mir zu kurz. Ich möchte ihn gerne zurückschicken und die Grösse L bestellen. Können Sie mir ein Retourenetikett zustellen?\n\nMerci und freundliche Grüsse\nMarco Keller",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-003",
+    "sender_name": "Sarah Whitmore",
+    "sender_email": "s.whitmore@mailexample.co.uk",
+    "subject": "Damaged tent pole in delivery ORD-77812",
+    "body": "Hello,\n\nMy order ORD-77812 arrived yesterday, but one of the tent poles is snapped in half. The box itself looked fine, so I assume it was damaged before shipping. I would like a replacement pole or a new tent, please. Photos attached.\n\nKind regards,\nSarah Whitmore",
+    "language": "en",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-004",
+    "sender_name": "Beat Zimmermann",
+    "sender_email": "b.zimmermann@post-beispiel.ch",
+    "subject": "Doppelt belastet – Bestellung #551200",
+    "body": "Sehr geehrte Damen und Herren\n\nBei der Bestellung #551200 wurde mir der Betrag von CHF 249.90 zweimal von der Kreditkarte abgebucht. Ich bitte Sie, die zweite Belastung umgehend zurückzuerstatten. Falls Sie per Banküberweisung erstatten, lautet mein Konto: CH93 0076 2011 6238 5295 7.\n\nFreundliche Grüsse\nBeat Zimmermann",
+    "language": "de",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-005",
+    "sender_name": "James O'Connor",
+    "sender_email": "james.oconnor@example-post.com",
+    "subject": "Where is my parcel?",
+    "body": "Hi there,\n\nI placed an order with you about two weeks ago and still haven't received anything. Unfortunately I can't find the order confirmation right now, but it was a set of garden torches and a picnic blanket. Could you check the status for me? The delivery address is in Dublin.\n\nThanks,\nJames O'Connor",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-006",
+    "sender_name": "Nadine Furrer",
+    "sender_email": "nadine.furrer@beispielmail.ch",
+    "subject": "Frage zur Hängematte 'Fjordbreeze'",
+    "body": "Grüezi mitenand\n\nIch interessiere mich für die Hängematte 'Fjordbreeze' aus Ihrem Sortiment. Wie hoch ist die maximale Belastung, und ist das Gestell im Preis inbegriffen? Wir möchten sie zu zweit nutzen.\n\nDanke für eine kurze Rückmeldung.\nFreundliche Grüsse\nNadine Furrer",
+    "language": "de",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-007",
+    "sender_name": "René Ackermann",
+    "sender_email": "r.ackermann@mail-beispiel.ch",
+    "subject": "Schon wieder Schrott geliefert – ich schicke alles zurück!",
+    "body": "Guten Tag\n\nZum dritten Mal bestelle ich bei Ihnen und zum dritten Mal kommt minderwertige Ware an. Der Gartentisch aus Bestellung ORD-90233 hat Kratzer, die Schrauben fehlen und die Anleitung ist auf Polnisch. So geht das nicht! Ich will das Ding zurückschicken und erwarte, dass Sie mir sofort ein Retourenetikett senden. Ehrlich gesagt überlege ich mir, ob ich je wieder bei Ihnen bestelle.\n\nR. Ackermann",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": true
+  },
+  {
+    "id": "em-008",
+    "sender_name": "Growth Blaster Team",
+    "sender_email": "marketing@growthblaster-mail.com",
+    "subject": "Boost your Q3 sales with AI-powered SEO!!!",
+    "body": "Dear business owner,\n\nAre you ready to 10x your online revenue? Our AI-powered SEO toolkit has helped 5,000+ shops dominate Google rankings. Book your FREE strategy call today at success@growthblaster-mail.com and get 40% off your first month!\n\nDon't miss out – this offer expires Friday.\n\nThe Growth Blaster Team",
+    "language": "en",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-009",
+    "sender_name": "Petra Anliker",
+    "sender_email": "petra.anliker@example-mail.ch",
+    "subject": "Lieferstatus Bestellung #672004",
+    "body": "Guten Tag\n\nKönnen Sie mir sagen, wann die Bestellung #672004 voraussichtlich eintrifft? Die Bestellbestätigung kam vor einer Woche, seither habe ich nichts mehr gehört. Ich wäre froh um eine Lieferung noch vor dem Wochenende.\n\nFreundliche Grüsse\nPetra Anliker",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-010",
+    "sender_name": "Daniel Roth",
+    "sender_email": "d.roth@beispiel-post.ch",
+    "subject": "Retoure Gartenstühle ORD-11276",
+    "body": "Sehr geehrtes Nordwind-Team\n\nDie vier Gartenstühle aus Bestellung ORD-11276 sind gut angekommen, allerdings ist die Farbe deutlich dunkler als auf den Produktbildern. Ich möchte sie darum zurückgeben. Wie gehe ich am besten vor, und übernehmen Sie die Rücksendekosten?\n\nBesten Dank\nDaniel Roth",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-011",
+    "sender_name": "Sibylle Marbach",
+    "sender_email": "s.marbach@webpost-beispiel.ch",
+    "subject": "Kompliment an Ihr Qualitätsteam",
+    "body": "Liebes Nordwind-Team\n\nHerzliche Gratulation zur 'wasserdichten' Zeltplane – nach einem einzigen Nieselregen hatten wir drinnen ein hübsches Planschbecken. Wirklich beeindruckend, wie viel Wasser da durchkommt. Falls Sie irgendwann ein Produkt verkaufen, das tatsächlich hält, was es verspricht, dürfen Sie sich gerne melden. Bis dahin trockne ich noch unsere Schlafsäcke.\n\nMit nassen Grüssen\nSibylle Marbach",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": true
+  },
+  {
+    "id": "em-012",
+    "sender_name": "Emily Hartley",
+    "sender_email": "emily.hartley@example-inbox.com",
+    "subject": "VAT question on invoice for ORD-20981",
+    "body": "Hello,\n\nI just received the invoice for order ORD-20981 and I'm a bit confused about the VAT line. I ordered from Germany – shouldn't German VAT apply instead of the Swiss rate shown? Could you clarify or send a corrected invoice?\n\nMany thanks,\nEmily Hartley",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-013",
+    "sender_name": "Reto Schmid",
+    "sender_email": "reto.schmid@mailbeispiel.ch",
+    "subject": "Lieferung ORD-58204 – Umzug steht an",
+    "body": "Grüezi\n\nIch warte auf die Bestellung ORD-58204 (Werkzeugset und zwei Regale). Da ich Ende Monat umziehe, wäre es wichtig zu wissen, ob die Lieferung noch an die aktuelle Adresse kommt. Sie erreichen mich auch telefonisch unter 079 123 45 67.\n\nBesten Dank für eine kurze Info.\nFreundliche Grüsse\nReto Schmid",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-014",
+    "sender_name": "Priya Sharma",
+    "sender_email": "priya.sharma@example-mail.com",
+    "subject": "Fire pit on a balcony – suitable?",
+    "body": "Hi,\n\nI'm interested in your 'Nordflame' fire pit but I live in an apartment with a medium-sized balcony. Is it safe to use there, and what are the exact dimensions and clearance requirements? Also, does it run on wood only or is there a gas version?\n\nBest,\nPriya Sharma",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-015",
+    "sender_name": "Corinne Meier",
+    "sender_email": "c.meier@beispielpost.ch",
+    "subject": "Rücksendung Duvet wegen Allergie",
+    "body": "Guten Tag\n\nIch habe letzte Woche bei Ihnen ein Duvet bestellt und musste leider feststellen, dass ich auf das Füllmaterial allergisch reagiere. Ich möchte es deshalb zurückgeben, es wurde nur eine Nacht gebraucht und ist frisch gewaschen. Die Bestellnummer finde ich gerade nicht, die Bestellung lief über diese E-Mail-Adresse.\n\nFreundliche Grüsse\nCorinne Meier",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-016",
+    "sender_name": "Kevin Steiner",
+    "sender_email": "kev.steiner@example-mail.ch",
+    "subject": "???",
+    "body": "Wo bleibt mein Paket???",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": true
+  },
+  {
+    "id": "em-017",
+    "sender_name": "Lukas Weber",
+    "sender_email": "lukas.weber.jobs@example-mail.ch",
+    "subject": "Application – Warehouse Logistics Specialist",
+    "body": "Dear Nordwind Commerce team,\n\nI saw your posting for a Warehouse Logistics Specialist and would like to apply. I have four years of experience in fulfillment operations and hold a valid forklift licence. My CV and references are attached; you can also reach me at +41 76 555 12 34 or lukas.w.private@example-inbox.ch.\n\nI look forward to hearing from you.\n\nBest regards,\nLukas Weber",
+    "language": "en",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-018",
+    "sender_name": "Silvia Kaufmann",
+    "sender_email": "silvia.kaufmann@webmail-beispiel.ch",
+    "subject": "Beschädigte Lieferung ORD-64108",
+    "body": "Sehr geehrte Damen und Herren\n\nDas Paket zur Bestellung ORD-64108 kam stark eingedrückt an, und die Solarleuchten im Innern sind zerkratzt. Zwei der sechs Leuchten funktionieren gar nicht. Ich erwarte einen Ersatz oder eine Preisreduktion. Fotos kann ich gerne nachliefern.\n\nFreundliche Grüsse\nSilvia Kaufmann",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-019",
+    "sender_name": "Thomas Gerber",
+    "sender_email": "t.gerber@beispiel-mail.ch",
+    "subject": "Veloträger passt nicht – Retoure #715520",
+    "body": "Grüezi\n\nDer Veloträger aus Bestellung #715520 passt leider nicht auf unser Auto, obwohl er laut Beschreibung kompatibel sein sollte. Ich möchte ihn darum retournieren. Die Originalverpackung ist noch vorhanden. Bitte senden Sie mir die Retourenunterlagen.\n\nMerci vielmal\nThomas Gerber",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-020",
+    "sender_name": "Mark Davies",
+    "sender_email": "mark.davies@example-office.com",
+    "subject": "Copy of invoice needed – ORD-40233",
+    "body": "Hi,\n\nCould you please send me a copy of the invoice for order ORD-40233? I need it for my company expense report and can't find the original email anymore. A PDF would be perfect.\n\nThanks a lot,\nMark Davies",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-021",
+    "sender_name": "Élodie Marchand",
+    "sender_email": "elodie.marchand@exemple-mail.fr",
+    "subject": "Où est ma commande ORD-29845 ?",
+    "body": "Bonjour,\n\nJ'ai passé la commande ORD-29845 il y a plus de deux semaines et je n'ai toujours rien reçu. Le suivi ne fonctionne pas et je n'ai reçu aucune information de votre part. Pouvez-vous me dire où se trouve mon colis ? C'était un cadeau d'anniversaire et je commence à m'inquiéter.\n\nMerci d'avance,\nÉlodie Marchand",
+    "language": "fr",
+    "true_category": "Lieferstatus",
+    "is_hard": true
+  },
+  {
+    "id": "em-022",
+    "sender_name": "Sandro Huber",
+    "sender_email": "sandro.huber@beispielmail.ch",
+    "subject": "Ersatzteile für Pavillon 'Seebrise'",
+    "body": "Guten Tag\n\nWir haben vor zwei Jahren Ihren Pavillon 'Seebrise' gekauft und sind sehr zufrieden. Nun ist uns beim Abbau eine Eckverbindung gebrochen. Gibt es Ersatzteile einzeln zu kaufen, und was würde so ein Verbindungsstück kosten?\n\nFreundliche Grüsse\nSandro Huber",
+    "language": "de",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-023",
+    "sender_name": "Hannah Fletcher",
+    "sender_email": "hannah.fletcher@example-inbox.co.uk",
+    "subject": "Return of kettle – order #820441",
+    "body": "Hello,\n\nI received the outdoor kettle from order #820441 as a gift, but I already own the same model. I'd like to return it for a refund – it's unopened and in its original packaging. Could you let me know how the return process works for UK customers?\n\nThank you,\nHannah Fletcher",
+    "language": "en",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-024",
+    "sender_name": "Ueli Baumgartner",
+    "sender_email": "u.baumgartner@example-post.ch",
+    "subject": "Keine Bewegung bei der Sendungsverfolgung",
+    "body": "Grüezi\n\nMeine Bestellung von Anfang Monat hängt laut Tracking seit fünf Tagen im Verteilzentrum fest. Es handelt sich um eine Feuerschale und Zubehör. Können Sie nachschauen, ob da etwas schiefgelaufen ist? Langsam mache ich mir Sorgen, dass das Paket verloren ging.\n\nBesten Dank und Gruss\nUeli Baumgartner",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-025",
+    "sender_name": "Franziska Rüegg",
+    "sender_email": "f.rueegg@moebel-rueegg-beispiel.ch",
+    "subject": "Anfrage Zusammenarbeit / Grosshandelskonditionen",
+    "body": "Sehr geehrte Damen und Herren\n\nWir sind ein Möbelhaus mit drei Filialen in der Ostschweiz und interessieren uns für eine Zusammenarbeit im Bereich Outdoor-Möbel. Bieten Sie Grosshandelskonditionen oder ein Partnerprogramm an? Für ein Gespräch erreichen Sie mich unter 044 812 33 44 oder via info@moebel-rueegg-beispiel.ch.\n\nMit freundlichen Grüssen\nFranziska Rüegg\nMöbelhaus Rüegg AG",
+    "language": "de",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-026",
+    "sender_name": "Peter Callaghan",
+    "sender_email": "p.callaghan@mailexample.ie",
+    "subject": "Wrong item delivered AGAIN – ORD-55671",
+    "body": "Hi,\n\nThis is the second time you've sent me the wrong item for order ORD-55671. I ordered the grey storage box, size L, and received a green watering can – again. I already went through your support chat last week and was promised the correct item. Please sort this out properly this time.\n\nRegards,\nPeter Callaghan",
+    "language": "en",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-027",
+    "sender_name": "Jasmin Odermatt",
+    "sender_email": "jasmin.odermatt@beispiel-mail.ch",
+    "subject": "Rückgabe Kissenset #660912",
+    "body": "Guten Tag\n\nIch möchte das Outdoor-Kissenset aus der Bestellung #660912 zurückgeben. Die Kissen sind qualitativ in Ordnung, passen aber farblich nicht zu unserer Lounge. Kann ich sie in der Originalverpackung einfach an Ihr Lager senden, oder brauche ich eine Retourennummer?\n\nFreundliche Grüsse\nJasmin Odermatt",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-028",
+    "sender_name": "Heinz Vogel",
+    "sender_email": "heinz.vogel@beispielpost.de",
+    "subject": "Rückerstattung ORD-71145 immer noch nicht eingetroffen",
+    "body": "Sehr geehrtes Kundendienst-Team\n\nvor drei Wochen habe ich die Ware aus Bestellung ORD-71145 retourniert, laut Ihrer Bestätigung wurde die Rückerstattung ausgelöst. Auf meinem Konto DE89 3704 0044 0532 0130 00 ist bis heute nichts eingegangen. Bitte prüfen Sie das und melden Sie sich bei mir, notfalls auch telefonisch unter +49 170 1234567.\n\nMit freundlichen Grüssen\nHeinz Vogel",
+    "language": "de",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-029",
+    "sender_name": "Oliver Bennett",
+    "sender_email": "oliver.bennett@example-mail.co.uk",
+    "subject": "Shipping status to the UK – ORD-88123",
+    "body": "Hello,\n\nCould you give me an update on order ORD-88123? The tracking says it left Switzerland six days ago but there's been no movement since. Is it stuck in UK customs? Any information would be appreciated as I'm away from home next week.\n\nBest wishes,\nOliver Bennett",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-030",
+    "sender_name": "Claudia Steiner",
+    "sender_email": "claudia.steiner@example-mail.ch",
+    "subject": "Loungekissen waschbar?",
+    "body": "Grüezi\n\nBevor ich bestelle, hätte ich noch eine Frage zur Gartenlounge 'Alpenglühen': Sind die Bezüge der Kissen abnehmbar und in der Maschine waschbar? Und gibt es die Kissen auch einzeln nachzukaufen, falls mal eines kaputtgeht?\n\nDanke im Voraus.\nFreundliche Grüsse\nClaudia Steiner",
+    "language": "de",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-031",
+    "sender_name": "Megan Price",
+    "sender_email": "megan.price@example-inbox.com",
+    "subject": "Returning hiking boots – wrong size (#310577)",
+    "body": "Hi there,\n\nThe hiking boots from order #310577 are unfortunately half a size too small. I'd like to exchange them for a 40.5 if available, otherwise a refund is fine too. They've only been tried on indoors. What do I need to do?\n\nThanks!\nMegan",
+    "language": "en",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-032",
+    "sender_name": "Fabio Marti",
+    "sender_email": "fabio.marti@beispiel-post.ch",
+    "subject": "Bestellung ORD-92460 – kommt sie rechtzeitig?",
+    "body": "Hallo zusammen\n\nIch habe am Montag die Bestellung ORD-92460 aufgegeben (Grill und Zubehör). Am Samstag feiert mein Sohn Geburtstag – schafft es die Lieferung bis dann? Falls nicht, wäre ich froh um eine ehrliche Einschätzung, dann organisiere ich etwas anderes.\n\nDanke und Gruss\nFabio Marti",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-033",
+    "sender_name": "Rolf Hunziker",
+    "sender_email": "rolf.hunziker@webmail-beispiel.ch",
+    "subject": "Sonnenschirm nach einer Woche kaputt",
+    "body": "Guten Tag\n\nDer Sonnenschirm, den ich vor gut einer Woche bei Ihnen gekauft habe, ist bereits defekt. Der Kurbelmechanismus blockiert komplett, obwohl wir ihn ganz normal benutzt haben. Für ein Produkt in dieser Preisklasse ist das enttäuschend. Ich erwarte einen kostenlosen Ersatz oder die Reparatur.\n\nFreundliche Grüsse\nRolf Hunziker",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-034",
+    "sender_name": "Janet Mercer",
+    "sender_email": "janet.mercer@example-post.com",
+    "subject": "Refund for cancelled hotel booking",
+    "body": "Dear Sir or Madam,\n\nI am still waiting for the refund of my cancelled hotel booking in Interlaken from June (booking reference NW-HTL-4471). I was told by your call centre that the amount would be returned within 14 days. It has now been five weeks. Please process this immediately or I will contact my credit card company.\n\nYours faithfully,\nJanet Mercer",
+    "language": "en",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-035",
+    "sender_name": "Giulia Ferrari",
+    "sender_email": "giulia.ferrari@esempio-mail.it",
+    "subject": "Voglio restituire le sedie – qualità pessima",
+    "body": "Buongiorno,\n\nho ricevuto le quattro sedie da giardino dell'ordine ORD-30412 e sono molto delusa. La plastica sembra economica, una sedia scricchiola già dopo due giorni e il colore non corrisponde alle foto. Voglio restituire tutto e riavere i miei soldi. Vi prego di inviarmi le istruzioni per il reso al più presto.\n\nCordiali saluti,\nGiulia Ferrari",
+    "language": "it",
+    "true_category": "Retoure",
+    "is_hard": true
+  },
+  {
+    "id": "em-036",
+    "sender_name": "Andrew Kowalski",
+    "sender_email": "a.kowalski@example-mail.com",
+    "subject": "Wrong billing address on invoice ORD-15992",
+    "body": "Hello,\n\nThe invoice for order ORD-15992 shows my old billing address in Basel, but I updated my account to the new Zurich address months ago. Could you issue a corrected invoice? My accountant needs the right address for the records.\n\nThank you,\nAndrew Kowalski",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-037",
+    "sender_name": "Martina Wyss",
+    "sender_email": "martina.wyss@beispielmail.ch",
+    "subject": "Status Bestellung #401238",
+    "body": "Grüezi\n\nDarf ich freundlich nachfragen, wie es um die Bestellung #401238 steht? Der Gartentisch wurde mit Lieferfrist 5–7 Werktage angegeben, nun sind es schon neun. Gibt es eine Verzögerung beim Lieferanten?\n\nFreundliche Grüsse\nMartina Wyss",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-038",
+    "sender_name": "Tom Hendricks",
+    "sender_email": "tom.hendricks@example-inbox.com",
+    "subject": "Grill accessories compatibility",
+    "body": "Hi team,\n\nQuick question: is the rotisserie kit you sell compatible with the 'Nordgrill 500' from 2023, or only with the current 2025 model? And do you ship the cast iron griddle to Austria? Thanks in advance.\n\nCheers,\nTom",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-039",
+    "sender_name": "Pascal Brunner",
+    "sender_email": "pascal.brunner@example-post.ch",
+    "subject": "Doppelbestellung ORD-23881 – eine Lieferung zurück",
+    "body": "Guten Tag\n\nMir ist ein Fehler passiert: Ich habe die gleiche Bestellung versehentlich zweimal abgeschickt. Die zweite Lieferung mit der Nummer ORD-23881 möchte ich ungeöffnet zurücksenden. Bitte teilen Sie mir mit, wie ich vorgehen soll und wann die Rückerstattung erfolgt.\n\nBesten Dank\nPascal Brunner",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-040",
+    "sender_name": "Andrea Bachmann",
+    "sender_email": "a.bachmann@beispiel-mail.ch",
+    "subject": "UNGLAUBLICH – Glastisch zersprungen, Kinder gefährdet!",
+    "body": "Also das darf doch nicht wahr sein!!\n\nDer Glastisch, den wir bei Ihnen gekauft haben, ist gestern OHNE jede Einwirkung einfach zersprungen. Überall Glassplitter auf der Terrasse, meine Kinder haben zwei Meter daneben gespielt!! Es hätte sonstwas passieren können. Ich bin stinksauer und erwarte, dass sich sofort jemand bei mir meldet: +41 79 987 65 43. Die Bestellnummer finde ich in der Aufregung gerade nicht, die Bestellung war im Mai.\n\nAndrea Bachmann",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": true
+  },
+  {
+    "id": "em-041",
+    "sender_name": "Rachel Osei",
+    "sender_email": "rachel.osei@example-mail.com",
+    "subject": "Order ORD-67012 stuck in customs?",
+    "body": "Hello,\n\nMy order ORD-67012 has shown 'export scan completed' for over a week now. I'm wondering if it's being held at customs and whether I need to pay any import duties before it can be delivered. Could you check and let me know what's going on?\n\nThanks so much,\nRachel Osei",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-042",
+    "sender_name": "Krypto Gewinn Zentrale",
+    "sender_email": "no-reply@krypto-gewinn-beispiel.net",
+    "subject": "Letzte Chance: Ihr Bitcoin-Gewinn wartet!",
+    "body": "Herzlichen Glückwunsch!\n\nSie wurden ausgewählt, an unserem exklusiven Krypto-Programm teilzunehmen. Verdienen Sie bis zu CHF 5000 pro Woche – ganz ohne Vorkenntnisse! Klicken Sie jetzt auf den Link und sichern Sie sich Ihren Startbonus von CHF 250. Dieses Angebot gilt nur noch 24 Stunden!\n\nIhr Krypto-Gewinn-Team",
+    "language": "de",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-043",
+    "sender_name": "Vera Lang",
+    "sender_email": "vera.lang@webpost-beispiel.ch",
+    "subject": "Retoure #118834 – Rückerstattung auf Bankkonto",
+    "body": "Guten Tag\n\nIch sende heute die Stehlampe aus Bestellung #118834 zurück, sie ist mir zu gross für den Balkon. Da ich mit TWINT bezahlt habe und das Konto inzwischen gewechselt habe, bitte ich um Rückerstattung auf mein Bankkonto: CH56 0483 5012 3456 7800 9. Vielen Dank für die unkomplizierte Abwicklung.\n\nFreundliche Grüsse\nVera Lang",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-044",
+    "sender_name": "Sophie Turner",
+    "sender_email": "sophie.turner@example-office.co.uk",
+    "subject": "Payment reminder received but already paid – ORD-30126",
+    "body": "Dear Nordwind team,\n\nI received a payment reminder today for order ORD-30126, but I paid the invoice by bank transfer on the 2nd of July. I have the transaction confirmation from my bank if you need it. Could you check your records and confirm that no late fees will be applied?\n\nKind regards,\nSophie Turner",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-045",
+    "sender_name": "Jürg Kessler",
+    "sender_email": "juerg.kessler@beispiel-post.ch",
+    "subject": "Paket als zugestellt markiert – aber nicht erhalten (ORD-51209)",
+    "body": "Grüezi\n\nLaut Sendungsverfolgung wurde meine Bestellung ORD-51209 gestern um 14:32 Uhr zugestellt. Bei mir ist aber nichts angekommen, auch nicht bei den Nachbarn oder im Milchkasten. Können Sie beim Transporteur nachfragen, wo das Paket abgegeben wurde?\n\nBesten Dank für Ihre Hilfe.\nFreundliche Grüsse\nJürg Kessler",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-046",
+    "sender_name": "David Miller",
+    "sender_email": "david.miller@example-mail.com",
+    "subject": "Fire bowl 'Glut' – back in stock soon?",
+    "body": "Hi,\n\nThe fire bowl 'Glut 80cm' has been out of stock for a few weeks now. Do you know when it will be available again? And is it possible to get notified or pre-order? I'd rather wait for this model than buy a different one.\n\nBest regards,\nDavid Miller",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-047",
+    "sender_name": "Anita Moser",
+    "sender_email": "anita.moser@beispielmail.ch",
+    "subject": "Gebrauchtes Produkt erhalten",
+    "body": "Sehr geehrte Damen und Herren\n\nHeute kam meine Bestellung an, und ich bin ziemlich irritiert: Die Kühlbox war offensichtlich schon gebraucht. Im Innern hat es Flecken, es liegt sogar noch ein fremder Kassenzettel drin, und die Verpackung war neu verklebt. So etwas erwarte ich nicht, wenn ich Neuware bestelle. Bitte nehmen Sie Stellung dazu.\n\nFreundliche Grüsse\nAnita Moser",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-048",
+    "sender_name": "Stefan Aebi",
+    "sender_email": "stefan.aebi@example-mail.ch",
+    "subject": "Zelt zu klein – Rücksendung ORD-38845",
+    "body": "Hallo Nordwind-Team\n\nWir haben das Familienzelt aus Bestellung ORD-38845 am Wochenende im Garten testweise aufgestellt. Leider ist es für uns vier deutlich zu eng, obwohl es als 4-Personen-Zelt angeschrieben ist. Wir möchten es zurückgeben und allenfalls das grössere Modell bestellen. Es wurde nur einmal aufgebaut und ist sauber verpackt.\n\nDanke und freundliche Grüsse\nStefan Aebi",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-049",
+    "sender_name": "Laura Jenkins",
+    "sender_email": "laura.jenkins@example-inbox.com",
+    "subject": "Order #205617 'in transit' for 9 days",
+    "body": "Hi,\n\nMy order #205617 has been showing 'in transit' for nine days now, which seems way too long for a domestic delivery. Has the parcel been lost? If it can't be located, I'd like to know what the next steps are – replacement or refund.\n\nThanks,\nLaura Jenkins",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-050",
+    "sender_name": "Hansruedi Gasser",
+    "sender_email": "h.gasser@beispiel-post.ch",
+    "subject": "Allgemeine Infos",
+    "body": "Guten Tag\n\nIch bin durch einen Bekannten auf Ihre Firma aufmerksam geworden. Haben Sie einen Katalog oder eine Übersicht, die man bestellen kann? Mich würde generell interessieren, was Sie so alles anbieten und ob man auch vor Ort etwas anschauen kann.\n\nFreundliche Grüsse\nHansruedi Gasser",
+    "language": "de",
+    "true_category": "Sonstiges",
+    "is_hard": true
+  },
+  {
+    "id": "em-051",
+    "sender_name": "Monika Frei",
+    "sender_email": "monika.frei@webmail-beispiel.ch",
+    "subject": "Rückgabe Gartenschlauch",
+    "body": "Guten Tag\n\nIch möchte den Gartenschlauch aus meiner letzten Bestellung zurückgeben – wir haben festgestellt, dass 30 Meter für unseren Garten schlicht zu lang sind. Der Schlauch ist unbenutzt und originalverpackt. Können Sie mir sagen, wie die Rücksendung abläuft?\n\nMerci und freundliche Grüsse\nMonika Frei",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-052",
+    "sender_name": "Ben Carter",
+    "sender_email": "ben.carter@example-office.com",
+    "subject": "Invoice reissue to company name – ORD-84520",
+    "body": "Hello,\n\nI ordered office terrace furniture under my private name (order ORD-84520), but the purchase should actually be billed to my company, Carter Consulting GmbH. Could you reissue the invoice with the company name and our VAT number? I'll send the details once you confirm this is possible.\n\nBest,\nBen Carter",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-053",
+    "sender_name": "Christoph Näf",
+    "sender_email": "ch.naef@beispielmail.ch",
+    "subject": "Expresslieferung ORD-60318 nicht express",
+    "body": "Guten Tag\n\nIch habe bei der Bestellung ORD-60318 extra den Expressversand für CHF 19.90 gewählt, Lieferung in 1–2 Tagen. Heute ist Tag vier und das Paket ist immer noch nicht da. Wo bleibt die Lieferung, und bekomme ich die Expressgebühr zurück? Bei Fragen erreichen Sie mich unter 0041441234567.\n\nFreundliche Grüsse\nChristoph Näf",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-054",
+    "sender_name": "Doris Schwab",
+    "sender_email": "doris.schwab@example-post.ch",
+    "subject": "Artikel fehlt in Lieferung #530177",
+    "body": "Sehr geehrtes Team\n\nIn der heute eingetroffenen Lieferung #530177 fehlt einer der bestellten Artikel: Die Picknickdecke war nicht im Paket, obwohl sie auf dem Lieferschein aufgeführt ist. Die anderen Artikel sind vollständig. Bitte senden Sie mir die Decke nach oder erstatten Sie den Betrag.\n\nFreundliche Grüsse\nDoris Schwab",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-055",
+    "sender_name": "Charlotte Reid",
+    "sender_email": "charlotte.reid@example-mail.co.uk",
+    "subject": "Gift wrapping and engraving?",
+    "body": "Hi,\n\nI was wondering – do you offer any kind of gift service? Like wrapping, personal messages, or maybe engraving on some of your products? I couldn't find anything on the website but maybe I missed it. It's not about a specific order yet, just checking what's generally possible before I decide.\n\nThanks,\nCharlotte",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": true
+  },
+  {
+    "id": "em-056",
+    "sender_name": "Adrian Bühler",
+    "sender_email": "adrian.buehler@beispiel-mail.ch",
+    "subject": "Laternen-Set ORD-74091 zu spät angekommen – Rückgabe",
+    "body": "Guten Tag\n\nDas Laternen-Set aus Bestellung ORD-74091 war für ein Gartenfest am letzten Samstag gedacht, kam aber erst am Montag an. Ich habe darum keine Verwendung mehr dafür und möchte das Set ungeöffnet retournieren. Bitte lassen Sie mir ein Rücksendeetikett zukommen.\n\nFreundliche Grüsse\nAdrian Bühler",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-057",
+    "sender_name": "Simone Graf",
+    "sender_email": "simone.graf@example-mail.ch",
+    "subject": "Frage zum Lieferfenster",
+    "body": "Grüezi\n\nIch habe gestern bei Ihnen bestellt und die Versandbestätigung erhalten. Nun meine Frage: Wird die Lieferung avisiert, bzw. kann ich ein Zeitfenster wählen? Ich bin tagsüber selten zu Hause und möchte vermeiden, dass das Paket beim Nachbarn landet.\n\nBesten Dank\nSimone Graf",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-058",
+    "sender_name": "Marcus Webb",
+    "sender_email": "marcus.webb@example-inbox.com",
+    "subject": "Bug in your checkout?",
+    "body": "Hi there,\n\nJust wanted to flag something: when I try to check out with PayPal on your website, the page reloads and my basket empties. Happened three times on Chrome yesterday evening. I eventually paid by card, so no action needed for me – but you might be losing sales because of this.\n\nCheers,\nMarcus",
+    "language": "en",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-059",
+    "sender_name": "Werner Lüthi",
+    "sender_email": "w.luethi@beispielpost.ch",
+    "subject": "Abrechnung",
+    "body": "Guten Tag\n\nDa stimmt etwas mit der Abrechnung nicht. Der Betrag kommt mir zu hoch vor. Bitte um Klärung.\n\nW. Lüthi",
+    "language": "de",
+    "true_category": "Rechnungsfrage",
+    "is_hard": true
+  },
+  {
+    "id": "em-060",
+    "sender_name": "Charlotte Nguyen",
+    "sender_email": "c.nguyen@example-mail.com",
+    "subject": "Courier threw my parcel over the fence – ORD-49902",
+    "body": "Hello,\n\nI'm quite upset about the delivery of order ORD-49902. Our doorbell camera shows the courier literally throwing the box over our garden fence. The metal fire pit inside is now dented on one side. I expect a partial refund or a replacement, and please pass on a complaint to your delivery partner.\n\nRegards,\nCharlotte Nguyen",
+    "language": "en",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-061",
+    "sender_name": "Remo Widmer",
+    "sender_email": "remo.widmer@beispiel-post.ch",
+    "subject": "Nachfrage zu ORD-27743",
+    "body": "Hallo zusammen\n\nKurze Nachfrage zur Bestellung ORD-27743: Im Shop stand 'Lieferung in 3–5 Werktagen', bestellt habe ich vor sechs Werktagen. Gibt es einen neuen Liefertermin? Kein Drama, ich möchte nur planen können.\n\nDanke und Gruss\nRemo Widmer",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-062",
+    "sender_name": "Aisha Patel",
+    "sender_email": "aisha.patel@example-mail.co.uk",
+    "subject": "Outdoor rug – materials and sustainability",
+    "body": "Hello,\n\nI'm considering the 'Nordic Weave' outdoor rug and have a few questions. What material is it made of exactly, and is it free from PFAS? Do you have any sustainability certificates for it, like OEKO-TEX? We have a toddler who will be crawling on it, so this matters to us.\n\nMany thanks,\nAisha Patel",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-063",
+    "sender_name": "Bruno Schärer",
+    "sender_email": "bruno.schaerer@webpost-beispiel.ch",
+    "subject": "Geld zurück",
+    "body": "Guten Tag\n\nIch will das zurückschicken und mein Geld zurück. Es entspricht nicht dem, was ich erwartet habe. Wie muss ich vorgehen?\n\nB. Schärer",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": true
+  },
+  {
+    "id": "em-064",
+    "sender_name": "George Hamilton",
+    "sender_email": "george.hamilton@example-post.com",
+    "subject": "Tracking number for order #612330?",
+    "body": "Hi,\n\nI got the shipping confirmation for order #612330 two days ago, but the email didn't contain a tracking number. Could you send me the tracking link so I can follow the delivery? Thanks in advance.\n\nBest,\nGeorge Hamilton",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-065",
+    "sender_name": "Brigitte Roos",
+    "sender_email": "brigitte.roos@beispielmail.ch",
+    "subject": "Falsches Produkt in Lieferung ORD-85517",
+    "body": "Sehr geehrte Damen und Herren\n\nAnstelle des bestellten Hochbeets aus Lärchenholz (Bestellung ORD-85517) wurde mir ein Komposter geliefert. Auf der Etikette steht sogar meine Bestellnummer, der Inhalt stimmt aber nicht. Bitte klären Sie das ab und liefern Sie mir das richtige Produkt. Den Komposter gebe ich selbstverständlich zurück.\n\nFreundliche Grüsse\nBrigitte Roos",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-066",
+    "sender_name": "Roman Zbinden",
+    "sender_email": "roman.zbinden@beispiel-mail.ch",
+    "subject": "Löschung meines Kundenkontos",
+    "body": "Guten Tag\n\nIch bitte Sie, mein Kundenkonto und alle damit verbundenen persönlichen Daten zu löschen. Ich habe in letzter Zeit nichts mehr bestellt und möchte mein Konto nicht weiterführen. Bitte bestätigen Sie mir die Löschung schriftlich.\n\nFreundliche Grüsse\nRoman Zbinden",
+    "language": "de",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-067",
+    "sender_name": "Nina Rossi",
+    "sender_email": "nina.rossi@example-mail.com",
+    "subject": "Charged in CHF instead of EUR? Order ORD-19204",
+    "body": "Hello,\n\nI ordered from Italy and expected to pay in euros, but my card statement shows a charge in Swiss francs for order ORD-19204, plus a currency conversion fee from my bank. Was this correct? The website showed prices in EUR during checkout, so I'm confused about the final amount.\n\nBest regards,\nNina Rossi",
+    "language": "en",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-068",
+    "sender_name": "Patrick Sutter",
+    "sender_email": "patrick.sutter@example-post.ch",
+    "subject": "Teilretoure aus meiner Bestellung",
+    "body": "Grüezi\n\nVon meiner letzten Bestellung möchte ich zwei der drei Artikel zurückgeben: die Kühltasche und die Campinglampe. Den Klapptisch behalte ich. Beide Artikel sind unbenutzt. Ist eine Teilrücksendung möglich, und wird der Betrag automatisch angepasst?\n\nBesten Dank\nPatrick Sutter",
+    "language": "de",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-069",
+    "sender_name": "Katrin Bosshard",
+    "sender_email": "katrin.bosshard@beispielpost.ch",
+    "subject": "ORD-44518 – brauche das Material fürs Campingwochenende",
+    "body": "Hallo Nordwind-Team\n\nMeine Bestellung ORD-44518 (Campingkocher und Isomatten) ist überfällig. Wir fahren am Freitagmorgen ins Tessin und brauchen das Material zwingend vorher. Falls die Lieferung nicht bis Donnerstag klappt, rufen Sie mich bitte kurz an: 076 234 56 78. Dann muss ich mir etwas anderes überlegen.\n\nDanke vielmal!\nKatrin Bosshard",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-070",
+    "sender_name": "Ethan Brooks",
+    "sender_email": "ethan.brooks@example-inbox.com",
+    "subject": "Difference between 'Fjell 3' and 'Fjell 3 Pro' tents",
+    "body": "Hi,\n\nI'm trying to decide between the 'Fjell 3' and the 'Fjell 3 Pro' tent. Apart from the price, what are the actual differences? Is the Pro version really worth it for occasional summer camping, or is that more for alpine conditions? A short comparison would really help.\n\nThanks,\nEthan",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-071",
+    "sender_name": "Markus Ledermann",
+    "sender_email": "m.ledermann@example-mail.ch",
+    "subject": "Starker Chemiegeruch bei Bestellung #284659",
+    "body": "Guten Tag\n\nDie Outdoor-Matte aus Bestellung #284659 riecht extrem stark nach Chemie, auch nach drei Tagen Auslüften auf dem Balkon. Wir haben Bedenken, sie im Kinderzimmerbereich zu verwenden. Ist das normal bei diesem Produkt, oder liegt ein Materialfehler vor? Je nach Antwort möchte ich sie zurückgeben.\n\nFreundliche Grüsse\nMarkus Ledermann",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-072",
+    "sender_name": "Erich Stadelmann",
+    "sender_email": "e.stadelmann@beispiel-post.ch",
+    "subject": "SEIT ZWEI WOCHEN WARTE ICH!!!",
+    "body": "WO IST MEINE BESTELLUNG ORD-16702???\n\nSeit ZWEI WOCHEN warte ich jetzt und es passiert NICHTS. Keine Info, kein Anruf, keine Entschuldigung. Ich habe im Voraus bezahlt!! Wenn das Paket bis Ende Woche nicht da ist, will ich mein Geld zurück und Sie hören von meinem Anwalt.\n\nE. Stadelmann",
+    "language": "de",
+    "true_category": "Lieferstatus",
+    "is_hard": true
+  },
+  {
+    "id": "em-073",
+    "sender_name": "Zoe Lindqvist",
+    "sender_email": "zoe.lindqvist@example-uni.com",
+    "subject": "Interview request for my bachelor thesis",
+    "body": "Dear Nordwind Commerce team,\n\nI'm a business student writing my bachelor thesis on e-commerce logistics in the DACH region. Would someone from your fulfillment team be available for a 30-minute interview in the next few weeks? The results will be anonymised, and I'd be happy to share my findings with you afterwards.\n\nThank you for considering my request!\n\nBest regards,\nZoe Lindqvist",
+    "language": "en",
+    "true_category": "Sonstiges",
+    "is_hard": false
+  },
+  {
+    "id": "em-074",
+    "sender_name": "Erika Stalder",
+    "sender_email": "erika.stalder@webmail-beispiel.ch",
+    "subject": "Ratenzahlung für Rechnung #963012 möglich?",
+    "body": "Sehr geehrte Damen und Herren\n\nIch habe die Rechnung #963012 über CHF 640.00 erhalten. Aufgrund unerwarteter Ausgaben kann ich den Betrag diesen Monat nicht auf einmal begleichen. Wäre eine Zahlung in zwei oder drei Raten möglich? Ich bitte um eine kurze Bestätigung, damit keine Mahnung ausgelöst wird.\n\nMit bestem Dank und freundlichen Grüssen\nErika Stalder",
+    "language": "de",
+    "true_category": "Rechnungsfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-075",
+    "sender_name": "Chloe Martin",
+    "sender_email": "chloe.martin@example-mail.com",
+    "subject": "Parasol base compatibility",
+    "body": "Hi there,\n\nDoes your granite parasol base (40 kg) fit third-party parasols too? Mine has a pole diameter of 38 mm and it's not a Nordwind product. If it doesn't fit, do you sell adapter rings? Thanks for your help.\n\nBest,\nChloe Martin",
+    "language": "en",
+    "true_category": "Produktanfrage",
+    "is_hard": false
+  },
+  {
+    "id": "em-076",
+    "sender_name": "Ryan Cooper",
+    "sender_email": "ryan.cooper@example-post.com",
+    "subject": "Tracking link broken for ORD-70995",
+    "body": "Hi,\n\nMy order ORD-70995 shipped on Monday according to your email, but the tracking link just leads to an error page ('shipment not found'). Could you check whether the parcel actually went out and send me a working tracking link?\n\nThanks,\nRyan Cooper",
+    "language": "en",
+    "true_category": "Lieferstatus",
+    "is_hard": false
+  },
+  {
+    "id": "em-077",
+    "sender_name": "Yvonne Schuler",
+    "sender_email": "y.schuler@beispiel-mail.ch",
+    "subject": "Gartenbank nach 2 Wochen gebrochen – Geld zurück!",
+    "body": "Guten Tag\n\nDie Gartenbank aus Bestellung ORD-62330 ist nach nicht einmal zwei Wochen normalem Gebrauch gebrochen – ein Bein hat einfach nachgegeben, mein Mann ist beinahe gestürzt. Das ist ein klarer Materialfehler und schlicht gefährlich. Ich verlange die volle Rückerstattung und ein Retourenetikett für dieses Ding. Eine Reparatur oder ein Ersatz kommt für mich nicht in Frage.\n\nYvonne Schuler",
+    "language": "de",
+    "true_category": "Reklamation",
+    "is_hard": true
+  },
+  {
+    "id": "em-078",
+    "sender_name": "Isabella Moretti",
+    "sender_email": "isabella.moretti@example-mail.com",
+    "subject": "Return of garden lights – order #150488",
+    "body": "Hello,\n\nI'd like to return the string garden lights from order #150488. They work fine, but the light colour is much cooler than shown in the product photos and doesn't match our terrace. They've been up for one evening only and I still have all the packaging. How do I arrange the return?\n\nThank you,\nIsabella Moretti",
+    "language": "en",
+    "true_category": "Retoure",
+    "is_hard": false
+  },
+  {
+    "id": "em-079",
+    "sender_name": "Grace Adeyemi",
+    "sender_email": "grace.adeyemi@example-inbox.com",
+    "subject": "Third email – still no response about damaged bench (ORD-52217)",
+    "body": "Dear customer service,\n\nThis is now my third email about order ORD-52217. The garden bench arrived with a cracked armrest three weeks ago, and I have photos and two previous emails documenting this. I have received no reply apart from an automated confirmation. Please respond within the next five working days with a concrete solution, otherwise I will escalate this to the consumer protection office.\n\nSincerely,\nGrace Adeyemi",
+    "language": "en",
+    "true_category": "Reklamation",
+    "is_hard": false
+  },
+  {
+    "id": "em-080",
+    "sender_name": "Nathan Wells",
+    "sender_email": "nathan.wells@example-post.com",
+    "subject": "BBQ cover doesn't fit – return for ORD-91104",
+    "body": "Hi team,\n\nThe BBQ cover from order ORD-91104 unfortunately doesn't fit my grill – it's about 10 cm too short even though I measured beforehand. I'd like to return it and order the XL version instead. It's unused and still in the plastic wrapping. Please send me the return instructions.\n\nCheers,\nNathan Wells",
+    "language": "en",
+    "true_category": "Retoure",
+    "is_hard": false
+  }
+]

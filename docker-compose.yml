@@ -1,0 +1,32 @@
+# Inbox Copilot: one container running both the Streamlit app and tailscaled
+# (userspace networking — no TUN device, no extra capabilities).
+#
+# The container joins the tailnet as device "inbox-copilot": the app reaches
+# the llama.cpp host by MagicDNS name, and the UI is reachable from the
+# tailnet at http://inbox-copilot:8501 (and from the Docker host at :8501).
+#
+# Setup:
+#   1. Create a reusable auth key in the Tailscale admin console
+#      (Settings -> Keys) and put it in .env as TS_AUTHKEY.
+#   2. Set LLM_BASE_URL in .env to your llama.cpp host's tailnet name/IP.
+#   3. docker compose up -d --build
+
+services:
+  app:
+    build: .
+    environment:
+      - TS_AUTHKEY=${TS_AUTHKEY:-}
+      - TS_HOSTNAME=${TS_HOSTNAME:-inbox-copilot}
+      - LLM_BASE_URL=${LLM_BASE_URL:-http://localhost:8080}
+      - LLM_MODEL=${LLM_MODEL:-Qwen2.5-3B-Instruct-Q4_K_M.gguf}
+      - APP_USERNAME=${APP_USERNAME:-}
+      - APP_PASSWORD_SALT=${APP_PASSWORD_SALT:-}
+      - APP_PASSWORD_HASH=${APP_PASSWORD_HASH:-}
+    ports:
+      - "8501:8501"
+    volumes:
+      - tailscale-state:/var/lib/tailscale   # keep tailnet identity across restarts
+    restart: unless-stopped
+
+volumes:
+  tailscale-state:
