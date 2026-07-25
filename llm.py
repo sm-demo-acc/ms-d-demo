@@ -93,10 +93,14 @@ def get_provider() -> LLMProvider:
 
 def server_reachable() -> bool:
     """Quick health probe (OpenAI-compatible /v1/models) so the UI can fall
-    back to demo mode when the LLM host is down or off the tailnet."""
+    back to demo mode when the LLM host is down or off the tailnet.
+
+    Requires a 200: when traffic runs through the tailscaled proxy, an
+    unreachable upstream still yields a valid HTTP response (502 from the
+    proxy), which must count as unreachable."""
     try:
-        httpx.get(f"{config.LLM_BASE_URL.rstrip('/')}/v1/models", timeout=2.0)
-        return True
+        response = httpx.get(f"{config.LLM_BASE_URL.rstrip('/')}/v1/models", timeout=2.0)
+        return response.status_code == 200
     except httpx.HTTPError:
         return False
 
